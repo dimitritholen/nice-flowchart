@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fc light" viewBox="0 40 880 330" width="880" height="330">
+  <style>
+    .fc { --bg:#ffffff; --line:#8b98aa; --text:#2e3746; --muted:#6b7584; --surface:#f5f6f8; --outline:#c6cdd6; --pill:#ffffff; --pill-line:#aab4c1; --action:#a6afbc; --action-text:#ffffff; --system:#eceef2; --tag:#f0f2f5; --ui:#5a626d; --ok:#3cc25b; --err:#f06a6a; --ok-soft:#e2f5e7; --ok-text:#2c7a45; --err-soft:#fde7e9; --err-text:#c4424c; }
+    .fc.dark { --bg:#14171c; --line:#6d7a8c; --text:#e6e9ee; --muted:#9aa3b0; --surface:#1d2128; --outline:#3b424d; --pill:#1a1e24; --pill-line:#4b5463; --action:#4a5463; --action-text:#f1f3f6; --system:#262b33; --tag:#232830; --ui:#8a94a2; --ok:#33b552; --err:#e25e5e; --ok-soft:#17321f; --ok-text:#80d898; --err-soft:#3a1d22; --err-text:#f08b93; }
+    @media (prefers-color-scheme: dark) {
+      .fc.auto { --bg:#14171c; --line:#6d7a8c; --text:#e6e9ee; --muted:#9aa3b0; --surface:#1d2128; --outline:#3b424d; --pill:#1a1e24; --pill-line:#4b5463; --action:#4a5463; --action-text:#f1f3f6; --system:#262b33; --tag:#232830; --ui:#8a94a2; --ok:#33b552; --err:#e25e5e; --ok-soft:#17321f; --ok-text:#80d898; --err-soft:#3a1d22; --err-text:#f08b93; }
+    }
+    .fc text { font-family: Inter, "Segoe UI", "Helvetica Neue", Arial, "Liberation Sans", sans-serif; font-size: 12px; fill: var(--text); }
+    .bg { fill: var(--bg); }
+    .edge { fill: none; stroke: var(--line); stroke-width: 1.25; }
+    .edge.dashed { stroke-dasharray: 4 3; }
+    .m-arrow { fill: var(--line); }
+    .m-dot { fill: var(--bg); stroke: var(--line); stroke-width: 1.25; }
+    .screen { fill: var(--surface); stroke: var(--outline); stroke-width: 1; }
+    .screen-ui { fill: var(--ui); }
+    .caption { fill: var(--muted); font-size: 11px; }
+    .option { fill: var(--pill); stroke: var(--pill-line); stroke-width: 1.25; }
+    .num { fill: var(--pill); stroke: var(--pill-line); stroke-width: 1.25; }
+    .fc .num-text { font-size: 11px; font-weight: 600; }
+    .fc .label { font-weight: 600; }
+    .action { fill: var(--action); }
+    .fc .action-text { fill: var(--action-text); font-weight: 600; }
+    .system { fill: var(--system); }
+    .decision { fill: var(--bg); stroke: var(--line); stroke-width: 1.25; stroke-dasharray: 4 3; }
+    .tag { fill: var(--tag); }
+    .fc .tag-text { fill: var(--muted); font-size: 11px; }
+    .badge-ok { fill: var(--ok); }
+    .badge-err { fill: var(--err); }
+    .badge-mark { fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .end-ok { fill: var(--ok-soft); }
+    .fc .end-ok-text { fill: var(--ok-text); font-weight: 600; }
+    .end-err { fill: var(--err-soft); }
+    .fc .end-err-text { fill: var(--err-text); font-size: 11px; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 7 7" refX="7" refY="3.5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="m-arrow" d="M0,0 L7,3.5 L0,7 z"/>
+    </marker>
+    <marker id="dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse">
+      <circle class="m-dot" cx="4" cy="4" r="2.75"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" y="40" width="880" height="330"/>
+
+  <!-- screen -->
+  <rect class="screen" x="60" y="150" width="34" height="60" rx="6"/>
+  <text class="caption" x="77" y="228" text-anchor="middle">Signup page</text>
+
+  <!-- option pills -->
+  <rect class="option" x="160" y="106" width="170" height="28" rx="14"/>
+  <circle class="num" cx="176" cy="120" r="9"/>
+  <text class="num-text" x="176" y="120" dy="0.35em" text-anchor="middle">1</text>
+  <text class="label" x="260" y="120" dy="0.35em" text-anchor="middle">With email</text>
+
+  <rect class="option" x="160" y="226" width="170" height="28" rx="14"/>
+  <circle class="num" cx="176" cy="240" r="9"/>
+  <text class="num-text" x="176" y="240" dy="0.35em" text-anchor="middle">2</text>
+  <text class="label" x="260" y="240" dy="0.35em" text-anchor="middle">With Google</text>
+
+  <!-- decision -->
+  <polygon class="decision" points="520,64 576,120 520,176 464,120"/>
+  <text class="label" x="520" y="113" dy="0.35em" text-anchor="middle">Valid</text>
+  <text class="label" x="520" y="128" dy="0.35em" text-anchor="middle">credentials?</text>
+
+  <!-- screen with popup -->
+  <rect class="screen" x="620" y="90" width="34" height="60" rx="6"/>
+  <rect class="screen-ui" x="630" y="113" width="14" height="14" rx="2"/>
+  <text class="caption" x="637" y="168" text-anchor="middle">Popup: login</text>
+  <text class="caption" x="637" y="182" text-anchor="middle">confirmed</text>
+
+  <!-- end states -->
+  <rect class="end-ok" x="700" y="106" width="120" height="28" rx="14"/>
+  <text class="end-ok-text" x="760" y="120" dy="0.35em" text-anchor="middle">Signed in</text>
+  <rect class="end-err" x="470" y="226" width="100" height="24" rx="12"/>
+  <text class="end-err-text" x="520" y="238" dy="0.35em" text-anchor="middle">Error message</text>
+
+  <!-- system node -->
+  <circle class="system" cx="245" cy="330" r="30"/>
+  <text class="label" x="245" y="323" dy="0.35em" text-anchor="middle">System</text>
+  <text class="label" x="245" y="338" dy="0.35em" text-anchor="middle">email</text>
+
+  <!-- action -->
+  <rect class="action" x="420" y="314" width="206" height="32" rx="16"/>
+  <text class="action-text" x="523" y="330" dy="0.35em" text-anchor="middle">Verification email to inbox</text>
+
+  <!-- edges: after nodes so the start dots show; before labels and badges -->
+  <path class="edge" d="M94,180 H122 Q130,180 130,172 V128 Q130,120 138,120 H160" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge" d="M94,180 H122 Q130,180 130,188 V232 Q130,240 138,240 H160" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge" d="M330,120 H464" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge" d="M576,120 H620" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge" d="M654,120 H700" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge" d="M520,176 V226" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge" d="M245,254 V300" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge" d="M275,330 H420" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+  <path class="edge dashed" d="M626,330 H752 Q760,330 760,322 V134" marker-start="url(#dot)" marker-end="url(#arrow)"/>
+
+  <!-- edge label -->
+  <rect class="tag" x="361" y="110" width="84" height="20" rx="10"/>
+  <text class="tag-text" x="403" y="120" dy="0.35em" text-anchor="middle">submit form</text>
+
+  <!-- edge label on a vertical line -->
+  <rect class="tag" x="688" y="217" width="144" height="20" rx="10"/>
+  <text class="tag-text" x="760" y="227" dy="0.35em" text-anchor="middle">from verification link</text>
+  <!-- badges -->
+  <circle class="badge-ok" cx="598" cy="120" r="9"/>
+  <path class="badge-mark" d="M594,120 L597,123 L602.5,117"/>
+  <circle class="badge-err" cx="520" cy="201" r="9"/>
+  <path class="badge-mark" d="M516.5,197.5 L523.5,204.5 M523.5,197.5 L516.5,204.5"/>
+
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "nice-flowchart",
+  "version": "1.0.0",
+  "description": "Flowcharts, user flows and decision diagrams as clean hand-laid SVG: light, dark or auto, left to right or top to bottom",
+  "author": { "name": "Dimitri Tholen" }
+}

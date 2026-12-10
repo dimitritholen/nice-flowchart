@@ -1,0 +1,6 @@
+{
+  "name": "nice-flowchart",
+  "description": "The nice-flowchart plugin for Claude Code",
+  "owner": { "name": "Dimitri Tholen" },
+  "plugins": [{ "name": "nice-flowchart", "source": "./" }]
+}
