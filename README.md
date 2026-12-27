@@ -1,3 +1,5 @@
+> **Archived.** Built in December 2026 as a Claude Code plugin with one skill that draws flowcharts and user flows as hand-laid SVG instead of Mermaid. No longer developed.
+
 # nice-flowchart
 
 A Claude Code plugin with one skill, `flowchart`. With it Claude draws flowcharts, user flows, process and decision diagrams as hand-laid SVG instead of Mermaid.
